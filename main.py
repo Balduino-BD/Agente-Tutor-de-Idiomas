@@ -1,10 +1,6 @@
 """
 Projeto: Agente Tutor de Idiomas
 
-Alunos: Balduino Da Silva, Loide Padre e Manuel Etiene
-
-Disciplina: Planejamento e Gestão de Projetos
-
 Descrição:
 Aplicação em Python com interface Tkinter para atuar como um agente tutor
 de idiomas. O sistema permite:
